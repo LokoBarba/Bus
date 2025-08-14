@@ -1,7 +1,5 @@
-Onde procurar mais sobre...
-https://github.com/ViniciusSilvaM/Testes_RooBus
 
-# 🚌 RooBus - Sistema de Rastreamento de Ônibus
+# 🚌 InfoBus - Sistema de Rastreamento de Ônibus
 
 Aplicativo web para rastreamento de ônibus urbanos em tempo real, desenvolvido com Next.js, React, TypeScript e MongoDB.
 
@@ -17,7 +15,7 @@ Aplicativo web para rastreamento de ônibus urbanos em tempo real, desenvolvido 
 ```bash
 # 1. Clone o repositório
 git clone <seu-repositorio>
-cd roobus
+cd bus
 
 # 2. Instale as dependências
 npm install

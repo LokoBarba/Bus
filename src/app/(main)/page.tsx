@@ -57,7 +57,7 @@ export default function HomePage() {
       {/* Cabeçalho com botão de login e cadastro */}
       <header className="flex justify-between items-center mb-6">
         <div>
-          <h1 className="text-2xl font-bold text-gray-800">🚌 RooBus</h1>
+          <h1 className="text-2xl font-bold text-gray-800">🚌 InfoBus</h1>
           <p className="text-gray-600">Rastreamento de ônibus em tempo real</p>
         </div>
 

@@ -7,11 +7,11 @@ import LinhaCards from '@/components/LinhaCards';
 
 // --- Dados Mockados ---
 const mockLinhas = [
-  { id: '1', linha: '214', nome: 'Vila Mineira', status: 'Pontual', tempoEstimado: 5 },
-  { id: '2', linha: '113', nome: 'Marechal Rondon', status: 'Atrasado', tempoEstimado: 15 },
-  { id: '3', linha: '211-A', nome: 'Atl. Cidade de Deus', ultimoLocal: 'Terminal Rodoviário' },
-  { id: '4', linha: '505', nome: 'Jardim Panorama', ultimoLocal: 'Praça Central' },
-  { id: '5', linha: '301', nome: 'Centro / UFR', status: 'Pontual', tempoEstimado: 12 },
+  { id: '1', linha: '5', nome: 'Guapurá', status: 'Cuidado!!!', tempoEstimado: 5 },
+  { id: '2', linha: '2', nome: 'Gaivota Via Pista', status: 'Atrasado', tempoEstimado: 15 },
+  { id: '3', linha: '7', nome: 'Oasis', ultimoLocal: 'Fim do mundo' },
+  { id: '4', linha: '1', nome: 'Centro', ultimoLocal: 'Praça Central' },
+  { id: '5', linha: '404', nome: 'Coronel', status: 'Onde fica?', tempoEstimado: 12 },
 ];
 // ----------------------
 

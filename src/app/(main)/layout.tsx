@@ -12,7 +12,7 @@ export default function MainLayout({
     <div className="flex flex-col min-h-screen">
 
       {/* 2. Adicione o Header aqui, passando um título padrão */}
-      <Header title="RooBus" />
+      <Header title="InfoBus" />
 
       <main className="flex-grow bg-gray-50">
         {children}
